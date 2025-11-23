@@ -9,5 +9,5 @@
 ---  
 ## Links  
 - Repository:[@siddik-rahman](https://github.com/siddik-rahman/order-summary-component-main)  
-- [Live Site ]:(https://siddik-rahman.github.io/order-summary-component-main/)
+- [Live Site ](https://siddik-rahman.github.io/order-summary-component-main/)
 
